@@ -1,4 +1,4 @@
-package com.kheloyaar
+package com.bubblixy.game
 
 import android.app.Application
 import com.facebook.react.PackageList

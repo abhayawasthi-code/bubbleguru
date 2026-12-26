@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>kheloyaar</string>
+	<string>Bubblixy</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -57,6 +57,11 @@
 	</dict>
   <key>RCTUseAssetCatalog</key>
 	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Fredoka-Bold.ttf</string>
+		<string>Fredoka-Medium.ttf</string>
+	</array>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>

@@ -73,3 +73,9 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Firebase deploy cache
+.firebase/
+
+# Android signing passwords
+/android/keystore.properties

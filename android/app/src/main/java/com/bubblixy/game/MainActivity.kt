@@ -1,4 +1,4 @@
-package com.kheloyaar
+package com.bubblixy.game
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
